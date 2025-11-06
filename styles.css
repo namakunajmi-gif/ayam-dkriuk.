@@ -1,0 +1,50 @@
+/* styles.css */
+:root{
+  --primary: #FF0000;
+  --accent: #FFD200;
+  --bg: #111;
+  --container-width: 1100px;
+  --text-white: #ffffff;
+  --muted: #666;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family: Inter, Arial, Helvetica, sans-serif;color:var(--text-white);background:#fff;}
+
+.container{width:90%;max-width:var(--container-width);margin:0 auto;}
+
+/* Header */
+.site-header{background:var(--primary);position:fixed;top:0;left:0;right:0;z-index:40;}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0;}
+.logo img{height:40px;display:block;}
+.menu-btn{background:transparent;border:0;color:var(--accent);font-weight:800;padding:8px 18px;border-radius:6px;cursor:pointer;font-size:16px;letter-spacing:1px;}
+
+/* Hero */
+.hero{height:86vh;min-height:520px;display:flex;align-items:center;position:relative;background-image:url('assets/ayam-bg.png');background-size:cover;background-position:center center;margin-top:64px;}
+.overlay{position:absolute;inset:0;background:rgba(0,0,0,0.45);}
+.hero-content{position:relative;text-align:center;width:100%;}
+.hero-content h1{font-size:96px;margin:0 0 12px;font-weight:800;line-height:0.95;color:var(--text-white);text-shadow:0 4px 18px rgba(0,0,0,0.6);}
+.subtitle{margin:0;font-size:20px;color:rgba(255,255,255,0.95);}
+
+/* Menu Section */
+.menu-section{background:#fff;color:#111;padding:60px 0;}
+.menu-section h2{text-align:center;margin:0 0 28px;font-size:32px;color:#111;}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;max-width:1100px;margin:0 auto;}
+.menu-card{background:#fff;border-radius:12px;padding:18px;border:1px solid #eee;box-shadow:0 6px 18px rgba(0,0,0,0.04);transition:transform .18s ease, box-shadow .18s ease;}
+.menu-card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(0,0,0,0.08);}
+.menu-card h3{margin:0 0 6px;color:#111;}
+.menu-card .price{margin:0;color:var(--primary);font-weight:700;}
+.menu-card .desc{margin-top:8px;color:var(--muted);font-size:14px;}
+
+/* Footer */
+.site-footer{padding:18px 0;text-align:center;background:#fafafa;color:#333;font-size:14px;}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero-content h1{font-size:56px;padding:0 18px;}
+  .subtitle{font-size:16px;}
+}
+@media (max-width:480px){
+  .hero{height:64vh;}
+  .hero-content h1{font-size:36px;}
+  .menu-btn{font-size:14px;padding:6px 12px;}
+}

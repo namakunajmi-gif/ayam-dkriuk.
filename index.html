@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ayam Dkriuk Ciamis</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#"><img src="assets/logo.svg" alt="Dkriuk Logo"></a>
+      <nav>
+        <button id="menuBtn" class="menu-btn">MENU</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content container">
+        <h1>Ayam Dkriuk Ciamis</h1>
+        <p class="subtitle">DKRIUK: Kriuknya Pecah!</p>
+      </div>
+    </section>
+
+    <section id="menu" class="menu-section container">
+      <h2>Menu Favorit Kami</h2>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <h3>Ayam Original</h3>
+          <p class="price">Rp15.000</p>
+          <p class="desc">Ayam goreng kriuk klasik, bumbu rahasia Dkriuk.</p>
+        </div>
+        <div class="menu-card">
+          <h3>Ayam Pedas</h3>
+          <p class="price">Rp17.000</p>
+          <p class="desc">Ayam goreng dengan baluran saus pedas spesial.</p>
+        </div>
+        <div class="menu-card">
+          <h3>Paket Hemat</h3>
+          <p class="price">Rp25.000</p>
+          <p class="desc">1 potong ayam + nasi + minuman. Pas buat kenyang!</p>
+        </div>
+        <div class="menu-card">
+          <h3>Kentang Goreng</h3>
+          <p class="price">Rp8.000</p>
+          <p class="desc">Sisi krispi sebagai pelengkap.</p>
+        </div>
+        <div class="menu-card">
+          <h3>Es Teh Manis</h3>
+          <p class="price">Rp5.000</p>
+          <p class="desc">Minuman segar untuk melengkapi santapan.</p>
+        </div>
+        <div class="menu-card">
+          <h3>Paket Keluarga</h3>
+          <p class="price">Rp95.000</p>
+          <p class="desc">Paket besar untuk 4 orang (lebih hemat).</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2025 Ayam Dkriuk Ciamis — Kriuknya Pecah Setiap Hari!</p>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // smooth scroll to menu
+    document.getElementById('menuBtn').addEventListener('click', function() {
+      document.getElementById('menu').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  </script>
+</body>
+</html>
